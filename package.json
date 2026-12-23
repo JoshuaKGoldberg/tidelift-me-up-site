@@ -36,7 +36,7 @@
 	"devDependencies": {
 		"@eslint-community/eslint-plugin-eslint-comments": "4.8.1",
 		"@eslint/js": "10.0.1",
-		"@eslint/markdown": "9.0.0",
+		"@eslint/markdown": "9.1.0",
 		"@next/eslint-plugin-next": "16.5.3",
 		"@types/eslint-plugin-jsx-a11y": "6.10.1",
 		"@types/node": "26.6.2",
