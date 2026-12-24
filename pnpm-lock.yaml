@@ -201,8 +201,8 @@ importers:
         specifier: ^10.1.0
         version: 10.1.0(@types/react@19.3.0)(react@19.3.1)(supports-color@7.2.0)
       tidelift-me-up:
-        specifier: ^0.7.0
-        version: 0.7.1
+        specifier: ^0.8.0
+        version: 0.8.0
     devDependencies:
       '@eslint-community/eslint-plugin-eslint-comments':
         specifier: 4.8.1
@@ -3168,6 +3168,10 @@ packages:
       '@clack/prompts':
         optional: true
 
+  parse-standard-args@0.6.0:
+    resolution: {integrity: sha512-2fFKoQGwUKj78wdv8hIR3xGXVMqDW6hwdLts7rZXn5dcpmFu1VAYAqDYOYutcDyRR6EFhFWk51UpZJ1PiO6U/A==}
+    engines: {node: '>=18.7.0'}
+
   parse-statements@1.0.11:
     resolution: {integrity: sha512-HlsyYdMBnbPQ9Jr/VgJ1YF4scnldvJpJxCVx6KgqPL4dxppsWrJHCIIxQXMJrqGnsRkNPATbeMJ8Yxu7JMsYcA==}
 
@@ -3625,8 +3629,8 @@ packages:
   throttled-queue@2.1.4:
     resolution: {integrity: sha512-YGdk8sdmr4ge3g+doFj/7RLF5kLM+Mi7DEciu9PHxnMJZMeVuZeTj31g4VE7ekUffx/IdbvrtOCiz62afg0mkg==}
 
-  tidelift-me-up@0.7.1:
-    resolution: {integrity: sha512-ZSMmggAXi84pYSYCHIOtoOemYOwnazPjJk8e9b9qGAHg5+yR1yyS2Nu3seKwiVfgNsKSj1yfHWIGdHZaNHEa6g==}
+  tidelift-me-up@0.8.0:
+    resolution: {integrity: sha512-5DcVhdb88Wfwtv8F2uVVBs1cigKPLbjq9OMQjFdEFUZYGvXg3ahTon4HzgMihG5TfbEsXGqd17IoLduO84k7zQ==}
     engines: {node: '>=18.12.0'}
     hasBin: true
 
@@ -7386,6 +7390,10 @@ snapshots:
     optionalDependencies:
       '@clack/prompts': 1.9.0
 
+  parse-standard-args@0.6.0:
+    dependencies:
+      '@standard-schema/spec': 1.1.0
+
   parse-statements@1.0.11: {}
 
   parse-url@9.2.0:
@@ -7848,12 +7856,14 @@ snapshots:
 
   throttled-queue@2.1.4: {}
 
-  tidelift-me-up@0.7.1:
+  tidelift-me-up@0.8.0:
     dependencies:
       chalk: 5.6.2
       npm-user: 6.1.1
       npm-username-to-packages: 0.1.5
       npm-whoami: 1.1.4
+      parse-standard-args: 0.6.0
+      zod: 4.6.7
 
   tinyexec@0.3.2: {}
 
