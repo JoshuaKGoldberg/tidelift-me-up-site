@@ -31,7 +31,7 @@
 		"react": "^19.0.0",
 		"react-dom": "^19.0.0",
 		"react-markdown": "^10.1.0",
-		"tidelift-me-up": "^0.7.0"
+		"tidelift-me-up": "^0.8.0"
 	},
 	"devDependencies": {
 		"@eslint-community/eslint-plugin-eslint-comments": "4.8.1",
