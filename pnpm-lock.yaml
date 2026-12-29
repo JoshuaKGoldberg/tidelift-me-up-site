@@ -201,8 +201,8 @@ importers:
         specifier: ^10.1.0
         version: 10.1.0(@types/react@19.3.0)(react@19.3.1)(supports-color@7.2.0)
       tidelift-me-up:
-        specifier: ^0.8.0
-        version: 0.8.1
+        specifier: ^0.9.0
+        version: 0.9.1
     devDependencies:
       '@eslint-community/eslint-plugin-eslint-comments':
         specifier: 4.8.1
@@ -3745,9 +3745,9 @@ packages:
     resolution: {integrity: sha512-3MZwCAsctT8/ZYv6g6JlfGJYqs2vURdgbJ2oLLNUAY4kIRpm0vOfddRsy3TphONABObLEHC4jetEpxGUJbWbQQ==}
     engines: {node: '>=18'}
 
-  tidelift-me-up@0.8.1:
-    resolution: {integrity: sha512-J8ZdnGzgSrvRBX35qrlYrXjqgy+oox8ScYHvYrsg8UYxek/MaRQviG4M366FsDZWSp9hkKwp4cvNPnnJfI6V0w==}
-    engines: {node: '>=18.12.0'}
+  tidelift-me-up@0.9.1:
+    resolution: {integrity: sha512-mngRYk1XvA60wYbRisombwHFq4rpu4keMUqBjVVFIUmqNwxNSo3jgc/Roc9XAW+uHwXPTnjgiA1MRdoi2ePtaQ==}
+    engines: {node: '>=22.22.2'}
     hasBin: true
 
   tinyexec@0.3.2:
@@ -7944,9 +7944,9 @@ snapshots:
 
   throttled-queue@4.0.3: {}
 
-  tidelift-me-up@0.8.1:
+  tidelift-me-up@0.9.1:
     dependencies:
-      chalk: 5.6.2
+      chalk: 6.0.1
       npm-user: 6.1.1
       npm-username-to-packages: 0.1.5
       npm-whoami: 1.1.4
